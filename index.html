@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Ejercicios de lógica de programación de JavaScript</h1>
+    <button onclick="diceNota()">Dice Nota</button>
+    <button onclick="mediaNota()">Media de notas</button>
+    <button onclick="validaContraseña()">Valida contraseña</button>
+    <script>
+        function diceNota() {
+            let nota = prompt("Dime la nota numérica");
+            let notaNum = Number(nota);
+            if (notaNum > 10 || notaNum < 0){
+                alert("Nota errónea");
+                return;
+            }
+            if (notaNum < 3){
+                alert("Muy deficiente")
+            }
+            if (notaNum >=3 && notaNum<5){
+                alert("Insuficiente")
+            }
+            if (notaNum >=5 && notaNum<6){
+                alert("Suficiente")
+            }
+            if (notaNum >=6 && notaNum<7){
+                alert("Bien")
+            }
+            if (notaNum >=7 && notaNum<9){
+                alert("Notable")
+            }
+            if (notaNum >=9 && notaNum<10){
+                alert("Sobresaliente")
+            }
+            if (notaNum == 10){
+                alert("Matricula de honor")
+            }
+            
+        }
+        function mediaNota() {
+            let nota1 = prompt ("Dime la primera nota")
+            let nota2 = prompt ("Dime la segunda nota")
+            let nota3 = prompt ("Dime la tercera nota")
+            let suma = Number(nota1) + Number(nota2) + Number(nota3)
+            let media = suma/3
+            if (media < 0){
+                alert ("Los valores proporcionados son erróneos")
+                return;
+            } 
+            if (media >= 5){
+                alert("Tu nota media es: " + media + " Asi que promocionas, ¡Enhorabuena!")
+            }
+            if (media < 5){
+                alert("No has promocionado")
+            }
+        }
+        function validaContraseña(){
+            clave1 = prompt("Escribe la contraseña")
+            clave2 = prompt("Escribela de nuevo")
+            if (clave1 == clave2){
+                alert ("Contraseña correcta")
+            } else {
+                alert("Contraseña incorrecta")
+            }
+        }
+    </script>
+</body>
+</html>
