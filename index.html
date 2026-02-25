@@ -9,7 +9,6 @@
     <h1>Ejercicios de lógica de programación de JavaScript</h1>
     <button onclick="diceNota()">Dice Nota</button>
     <button onclick="mediaNota()">Media de notas</button>
-    <button onclick="validaContraseña()">Valida contraseña</button>
     <script>
         function diceNota() {
             let nota = prompt("Dime la nota numérica");
@@ -56,15 +55,6 @@
             }
             if (media < 5){
                 alert("No has promocionado")
-            }
-        }
-        function validaContraseña(){
-            clave1 = prompt("Escribe la contraseña")
-            clave2 = prompt("Escribela de nuevo")
-            if (clave1 == clave2){
-                alert ("Contraseña correcta")
-            } else {
-                alert("Contraseña incorrecta")
             }
         }
     </script>
